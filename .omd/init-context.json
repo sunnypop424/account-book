@@ -1,0 +1,19 @@
+{
+  "reference_id": "toss",
+  "description": "TDS 스타일 개인용 식비·생활비 자동 가계부 Android 앱 (Kotlin/Jetpack Compose). 카드 문자/카카오톡/푸시 결제 알림 자동 수집, 키워드 규칙 분류, 포함/제외 토글.",
+  "mode": "inspired",
+  "delta_set": {
+    "axes": {},
+    "voiceHints": [],
+    "matchedKeywords": ["calm", "minimal", "trustworthy"],
+    "warnings": []
+  },
+  "philosophy_inputs": {
+    "project_name": "가계부 (Kakeibo)",
+    "founded": "2026-06",
+    "thesis": "결제 알림만으로 저절로 기록되는 가계부",
+    "rejected_default": "수동 입력 가계부의 번거로움",
+    "target_segments": ["자동 기록을 원하는 1인 가구 (개발자 본인)"]
+  },
+  "bootstrapped_at": "2026-06-12"
+}

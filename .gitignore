@@ -1,0 +1,19 @@
+*.iml
+.gradle
+/local.properties
+/keystore.properties
+/keystore/
+/.idea
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+.kotlin
+# 개인 금융 데이터·스크래치 (절대 커밋 금지)
+/.tmp/
+# 코드 백업 스냅샷
+/backup/
+# 로컬 머신 전용 설정
+.claude/settings.local.json
